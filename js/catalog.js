@@ -122,6 +122,42 @@ var catalogData = [
        stock: "Disponible por encargo",
        image: "img/rapero.jpg",
        description: { es: "Este pequeño aventurero de crochet está listo para llenar de música y alegría cualquier rincón de la casa. Tejido completamente a mano, puntada a puntada, es una pieza única creada con paciencia, dedicación y mucho amor.", en: "This little crochet adventurer is ready to fill any corner of the home with music and joy. Entirely handmade, stitch by stitch, it is a unique piece created with patience, dedication, and lots of love." }
-   }
+   },
+  {
+    id: 14,
+    name: "Pingüinos enamorados",
+    category: "Animal",
+    price: 10.00,
+    stock: "Disponible por encargo",
+    image: "img/PingüinosPareja.png",
+    description: { es: "🐧💕 ¡Pequeños pingüinitos hechos a mano! Pareja de adorables pingüinos amigurumi tejidos a crochet, con mucho mimo y detalle. En tonos rosa y negro, con sus alitas, patitas y caritas llenas de encanto. (Puedes elegir el color de la pareja). Ideales como llaveros, para regalar o para llevar siempre contigo. ", en: "🐧💕 Little handmade penguins! A pair of adorable crocheted amigurumi penguins, made with lots of care and attention to detail. In pink and black tones, with their little wings, feet, and faces full of charm. (You can choose the color of the pair). Perfect as keychains, gifts, or to carry with you everywhere." }
+  },
+  {
+    id: 15,
+    name: "Geisha",
+    category: "Muñeca",
+    price: 26.00,
+    stock: "Disponible por encargo",
+    image: "img/Geisha.png",
+    description: { es: "Preciosa muñeca japonesa tejida a crochet, con un elegante kimono azul decorado con pequeñas flores, peinado tradicional y delicados detalles artesanales.", en: "Beautiful Japanese crocheted doll, with an elegant blue kimono decorated with small flowers, traditional hairstyle and delicate handcrafted details." }
+  },
+  {
+    id: 16,
+    name: "Pareja de Osos",
+    category: "Animal",
+    price: 30.00,
+    stock: "Disponible por encargo",
+    image: "img/parejaOsos.jpg",
+    description: { es: "🐻💕 Pareja de ositos amigurumi hechos a mano. Una tierna pareja de ositos, hembra y macho, tejidos a crochet con mucho cariño y cuidando cada detalle. Dos muñequitos llenos de dulzura, ideales para regalar, decorar o celebrar el amor.", en: "🐻💕 Handmade amigurumi bear couple. A sweet pair of bears, female and male, crocheted with lots of love and attention to detail. Two little dolls full of sweetness, perfect for gifting, decorating, or celebrating love." }
+  },
+  {
+    id: 17,
+    name: "Mamá y Papá Noel",
+    category: "Navidad",
+    price: 30.00,
+    stock: "Disponible por encargo",
+    image: "img/parejaNoel.jpg",
+    description: { es: "🎅🎄 Papá y Mamá Noel amigurumi hechos a manoUna entrañable pareja navideña tejida a crochet con mucho cariño y cuidando cada detalle.Dos preciosos muñequitos llenos de ternura, perfectos para decorar tu hogar esta Navidad o para regalar algo especial.", en: "🎅🎄Handmade Amigurumi Santa and Mrs. Claus A lovable Christmas couple crocheted with lots of care and attention to detail.Two adorable little dolls full of tenderness, perfect for decorating your home this Christmas or giving as a special gift." }
+  }
 ];
 

@@ -34,6 +34,7 @@ var i18n = (function () {
       catFantasia:  "Fantasía",
       catMuñeca:    "Muñeca/o",
       catAnimales:  "Animal",
+      catNavidad:   "Navidad",
 
 
       /* Cards */
@@ -190,7 +191,7 @@ var i18n = (function () {
     var key = catKeyMap[internalName];
     return key ? t(key) : internalName;
   }
-  }
+  })
 
   /* ── Aplicar traducciones a todos los elementos con data-i18n ── */
   function applyStatic() {
